@@ -1,2 +1,3 @@
 # repository2-demo
-My second repository 
+My second repository.
+Author - Yovan 
